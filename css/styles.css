@@ -229,6 +229,7 @@ p { max-width: 62ch; text-wrap: pretty; }
 .ui-hours { font-size: 0.8125rem; color: var(--muted); font-weight: 600; }
 .ui-job { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); padding-block: var(--space-3); border-bottom: 1px solid var(--line); }
 .ui-btn { margin-top: var(--space-4); padding: var(--space-3); background: var(--coal); color: var(--bone); border-radius: 10px; text-align: center; font-weight: 700; }
+.soon { display: inline-block; margin-left: var(--space-2); padding: 1px 10px; border: 1.5px solid currentColor; border-radius: 99px; font-size: 0.75rem; font-weight: 700; vertical-align: 1px; }
 .pill { flex: none; padding: 2px 10px; border-radius: 99px; font-size: 0.75rem; font-weight: 700; background: oklch(0.92 0.04 250); }
 .pill-ok { background: oklch(0.9 0.1 150); }
 .pill-wait { background: oklch(0.93 0.09 85); }
@@ -285,6 +286,7 @@ p { max-width: 62ch; text-wrap: pretty; }
 .services-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-areas: "intro items" "sheet items"; grid-template-rows: auto 1fr; gap: var(--space-6) var(--space-9); align-items: start; }
 .services-intro { grid-area: intro; display: grid; gap: var(--space-4); }
 .services-intro p { color: var(--muted); font-size: var(--t-lead); line-height: 1.5; }
+.services-intro .price-note { color: var(--fg); font-weight: 700; }
 .estimate { display: contents; }
 .estimate fieldset { grid-area: items; border: 0; padding: 0; min-width: 0; }
 .items { border-top: 2px solid var(--rule); }

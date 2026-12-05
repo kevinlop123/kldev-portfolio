@@ -98,7 +98,7 @@
     "about.dt2": "Idiomas", "about.d2": "Inglés y español",
     "about.dt3": "Ideal para", "about.d3": "Plomería, electricidad, remodelación, limpieza, jardinería y otros oficios",
     "ct.title": "Cuéntame de tu proyecto.", "ct.sub": "Con unas pocas líneas basta. Te respondo con los siguientes pasos.",
-    "ct.call": "Llamar", "ct.text": "Texto",
+    "ct.email": "Correo", "ct.call": "Llamar", "ct.text": "Texto",
     "ct.picked": "Servicios en tu borrador",
     "ct.name": "Tu nombre", "ct.contact": "Correo o teléfono", "ct.msg": "Sobre el proyecto",
     "ct.e.name": "Escribe tu nombre para saber a quién responder.",

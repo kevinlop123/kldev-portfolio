@@ -34,7 +34,7 @@ If both are empty, it opens a prefilled text message to the number in the contac
 - Phone number: the Call and Text links in `index.html`, and `telephone` in the JSON-LD block.
 - Projects: the project grid in `index.html` ("Selected work") and one page per project in `projects/`. To add a project, copy a project page, add a tile to the grid, and add its Spanish strings to `js/main.js`. Replace `assets/img/lee-*.webp` when a site changes.
 - Spanish copy: the `ES` object at the top of `js/main.js`. Every translatable element in `index.html` has a `data-i18n` key.
-- Before launch with a real domain: add `<link rel="canonical">` and an absolute `og:image` to `index.html`.
+- Domain and email are set to `kldevstudio.com` and `kevin@kldevstudio.com` in `index.html`, `js/config.js`, `robots.txt` and `sitemap.xml`.
 
 ## Deploy
 

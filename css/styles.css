@@ -338,7 +338,7 @@ p { max-width: 62ch; text-wrap: pretty; }
 .direct-link:hover { background: var(--coal); border-color: var(--coal); color: var(--bone); transform: translateY(-2px); }
 .direct-link:hover span { color: var(--lime); }
 .direct-link span { color: var(--muted); font-weight: 600; }
-.direct-link b { font-family: var(--font-display); font-stretch: 108%; font-size: 1.25rem; font-weight: 800; }
+.direct-link b { overflow-wrap: anywhere; font-family: var(--font-display); font-stretch: 108%; font-size: 1.25rem; font-weight: 800; }
 
 .form { display: grid; gap: var(--space-5); padding: var(--space-6); background: var(--raised); color: var(--fg); border-radius: 16px; }
 .field { display: grid; gap: var(--space-2); }

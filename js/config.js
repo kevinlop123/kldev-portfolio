@@ -4,5 +4,5 @@
    With both empty, the form opens a prefilled text message to the number on the page. */
 window.KLDEV = {
   endpoint: "",
-  email: ""
+  email: "kevin@kldevstudio.com"
 };

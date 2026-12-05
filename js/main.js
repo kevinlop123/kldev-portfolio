@@ -115,7 +115,7 @@
   /* Messages built in script (both languages) */
   const MSG = {
     en: {
-      langLabel: "Cambiar a español", langBtn: "ES",
+      langLabel: "ES, cambiar a español", langBtn: "ES",
       sending: "Sending…",
       sent: "Message sent. I'll reply with next steps.",
       failed: "Couldn't send that. Text or call me instead.",
@@ -124,7 +124,7 @@
       hi: "Hi Kevin, I'm", reach: "Reach me at", services: "I'm interested in", project: "About the project"
     },
     es: {
-      langLabel: "Switch to English", langBtn: "EN",
+      langLabel: "EN, switch to English", langBtn: "EN",
       sending: "Enviando…",
       sent: "Mensaje enviado. Te respondo con los siguientes pasos.",
       failed: "No se pudo enviar. Mejor mándame un texto o llámame.",

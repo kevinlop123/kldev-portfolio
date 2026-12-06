@@ -4,6 +4,6 @@
    email:    used for a mailto fallback when no endpoint is set.
    With both empty, the form opens a prefilled text message to the number on the page. */
 window.KLDEV = {
-  endpoint: "",
+  endpoint: "https://script.google.com/a/macros/kldevstudio.com/s/AKfycbyhx5jEQ-xcTJGH7jk2epbkBOzagygZlpcJmowZwHWwL6Ep-mUzDy0c-PlXuHi1KCfz/exec",
   email: "kevin@kldevstudio.com"
 };

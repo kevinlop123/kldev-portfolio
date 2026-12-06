@@ -302,10 +302,12 @@
         try {
           const res = await fetch(cfg.endpoint, {
             method: "POST",
-            headers: { "Content-Type": "application/json", Accept: "application/json" },
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
             body: JSON.stringify(data)
           });
           if (!res.ok) throw new Error(String(res.status));
+          const out = await res.json();
+          if (!out.ok) throw new Error(out.error || "failed");
           form.reset();
           boxes.forEach((b) => { b.checked = false; });
           renderSelection();

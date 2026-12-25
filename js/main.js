@@ -89,7 +89,7 @@
     "svc.empty": "Todavía no elegiste nada. Escoge un servicio o describe el trabajo con tus palabras más abajo.",
     "svc.send": "Continuar con este borrador",
     "proc.title": "Cómo avanza un proyecto",
-    "proc.s1": "Primer mensaje", "proc.s1d": "Me cuentas de tu proyecto y de lo que necesitas, aquí mismo por chat.",
+    "proc.s1": "Primer mensaje", "proc.s1d": "Me cuentas de tu proyecto y de lo que necesitas, por el formulario, por texto o por correo.",
     "proc.s2": "Propuesta por escrito", "proc.s2d": "Alcance, tiempos y precio en lenguaje claro, antes de empezar a trabajar.",
     "proc.s3": "Construcción con vista previa", "proc.s3d": "Sigues un enlace de vista previa mientras toma forma y das tus comentarios en el camino.",
     "proc.s4": "Lanzamiento y entrega", "proc.s4d": "Dominio, hosting y correo conectados, una explicación corta, y todo queda a tu nombre.",
@@ -104,9 +104,14 @@
     "ct.picked": "Servicios en tu borrador",
     "ct.name": "Tu nombre", "ct.contact": "Correo o teléfono", "ct.msg": "Sobre el proyecto",
     "ct.e.name": "Escribe tu nombre para saber a quién responder.",
-    "ct.e.contact": "Escribe un correo o un teléfono para poder responderte.",
+    "ct.e.contact": "Escribe un correo o un teléfono para poder responderte, como nombre@ejemplo.com o (555) 123-4567.",
     "ct.e.msg": "Describe el proyecto en una frase, o elige un servicio arriba.",
     "ct.send": "Enviar mensaje",
+    "nf.title": "Página no encontrada | KLdev",
+    "nf.desc": "Esta página no existe o cambió de dirección.",
+    "nf.h1": "Esta página no existe.",
+    "nf.lead": "Puede que el enlace esté mal escrito o que la página haya cambiado de dirección.",
+    "nf.home": "Ir al inicio",
     "foot.loc": "Florida, EE. UU.", "foot.tag": "Diseño web y desarrollo de aplicaciones.", "foot.top": "Volver arriba",
     "meta.title": "KLdev | Sitios web y apps sencillas para todos",
     "meta.desc": "KLdev es Kevin López, desarrollador web en Florida que hace sitios rápidos y apps sencillas para negocios, creadores y cualquiera con una idea. Inglés y español."
@@ -242,11 +247,23 @@
       status.className = `form-status ${kind}`.trim();
     }
 
+    /* Same rule as isEmail_ and isPhone_ in apps-script/Code.gs */
+    function canReply(value) {
+      const digits = value.replace(/\D/g, "").length;
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) || (/^[\d\s()+.\-]+$/.test(value) && digits >= 7 && digits <= 15);
+    }
+
+    function clearError({ input, error }) {
+      input.setAttribute("aria-invalid", "false");
+      input.removeAttribute("aria-describedby");
+      error.hidden = true;
+    }
+
     function validate() {
       const picked = selectedLabels();
       const checks = {
         name: fields.name.input.value.trim().length > 0,
-        contact: fields.contact.input.value.trim().length > 0,
+        contact: canReply(fields.contact.input.value.trim()),
         message: fields.message.input.value.trim().length > 0 || picked.length > 0
       };
       let first = null;
@@ -261,15 +278,13 @@
       return !first;
     }
 
-    Object.values(fields).forEach(({ input, error }) => {
-      input.addEventListener("input", () => {
-        if (input.getAttribute("aria-invalid") === "true" && input.value.trim()) {
-          input.setAttribute("aria-invalid", "false");
-          input.removeAttribute("aria-describedby");
-          error.hidden = true;
-        }
+    Object.values(fields).forEach((field) => {
+      field.input.addEventListener("input", () => {
+        if (field.input.getAttribute("aria-invalid") === "true" && field.input.value.trim()) clearError(field);
       });
     });
+    /* Picking a service also satisfies the message field */
+    boxes.forEach((b) => b.addEventListener("change", () => { if (b.checked) clearError(fields.message); }));
 
     function composeText(data) {
       const m = MSG[lang];
@@ -291,7 +306,8 @@
         contact: fields.contact.input.value.trim(),
         message: fields.message.input.value.trim(),
         services: selectedLabels(),
-        language: lang
+        language: lang,
+        company: form.elements.company.value
       };
       const phone = $("#text").getAttribute("href").replace("sms:", "");
       const phoneShown = $("#text b").textContent;

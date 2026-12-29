@@ -7,6 +7,9 @@ Portfolio and services site for KLdev (Kevin López). Plain HTML, CSS and JavaSc
 ```
 index.html          home page (English; Spanish lives in js/main.js)
 projects/           one case-study page per project
+404.html            page shown for broken links
+_headers            security headers (Cloudflare)
+apps-script/        contact form receiver (Google Apps Script)
 css/styles.css      design tokens and styles
 js/config.js        contact settings
 js/main.js          language switch, services brief, navigation, contact form
@@ -24,7 +27,9 @@ Open http://localhost:8000.
 ## Contact form
 
 Set `endpoint` in `js/config.js` to any URL that accepts a JSON POST (Formspree, a Cloudflare Worker, and so on).
-The body is `{ name, contact, message, services, language }`.
+The body is `{ name, contact, message, services, language, company }`. `company` is a hidden spam trap and must be empty.
+
+The current endpoint is `apps-script/Code.gs`. Changes to that file only go live when you paste them into the Apps Script project and choose Deploy > Manage deployments > Edit > New version, which keeps the same URL.
 
 If `endpoint` is empty but `email` is set, the form opens a prefilled email.
 If both are empty, it opens a prefilled text message to the number in the contact section.

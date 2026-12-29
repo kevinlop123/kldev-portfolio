@@ -5,3 +5,5 @@ README.md
 .gitignore
 node_modules
 apps-script
+i18n
+.wrangler

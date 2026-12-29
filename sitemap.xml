@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kldevstudio.com/</loc></url>
-  <url><loc>https://kldevstudio.com/projects/lee-home-services</loc></url>
-  <url><loc>https://kldevstudio.com/projects/field-service-app</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://kldevstudio.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kldevstudio.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kldevstudio.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kldevstudio.com/"/>
+  </url>
+  <url>
+    <loc>https://kldevstudio.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kldevstudio.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kldevstudio.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kldevstudio.com/"/>
+  </url>
+  <url>
+    <loc>https://kldevstudio.com/projects/lee-home-services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kldevstudio.com/projects/lee-home-services"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kldevstudio.com/es/projects/lee-home-services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kldevstudio.com/projects/lee-home-services"/>
+  </url>
+  <url>
+    <loc>https://kldevstudio.com/es/projects/lee-home-services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kldevstudio.com/projects/lee-home-services"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kldevstudio.com/es/projects/lee-home-services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kldevstudio.com/projects/lee-home-services"/>
+  </url>
+  <url>
+    <loc>https://kldevstudio.com/projects/field-service-app</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kldevstudio.com/projects/field-service-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kldevstudio.com/es/projects/field-service-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kldevstudio.com/projects/field-service-app"/>
+  </url>
+  <url>
+    <loc>https://kldevstudio.com/es/projects/field-service-app</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kldevstudio.com/projects/field-service-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kldevstudio.com/es/projects/field-service-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kldevstudio.com/projects/field-service-app"/>
+  </url>
 </urlset>

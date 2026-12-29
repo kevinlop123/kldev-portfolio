@@ -137,6 +137,7 @@ p { max-width: 62ch; text-wrap: pretty; }
 .nav a:hover { border-bottom-color: var(--lime); }
 .bar-actions { display: flex; align-items: center; gap: var(--space-3); }
 .lang {
+  display: inline-flex; align-items: center; justify-content: center; text-decoration: none;
   min-width: 44px; min-height: 44px; padding: 0 var(--space-3);
   background: transparent; border: 1.5px solid var(--line); border-radius: 10px;
   font-weight: 700; font-size: 0.8125rem; letter-spacing: 0.04em; cursor: pointer;

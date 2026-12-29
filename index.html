@@ -3,30 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KLdev | Websites and simple apps for anyone</title>
-<meta name="description" content="KLdev is Kevin López, a web developer in Florida who builds fast websites and simple apps for businesses, creators and anyone with an idea. English and Spanish.">
+<title data-i18n="meta.title">KLdev | Websites and simple apps for anyone</title>
+<meta name="description" data-i18n-attr="content:meta.desc" content="KLdev is Kevin López, a web developer in Florida who builds fast websites and simple apps for businesses, creators and anyone with an idea. English and Spanish.">
 <meta name="theme-color" content="#171a18">
 <link rel="canonical" href="https://kldevstudio.com/">
+<link rel="alternate" hreflang="en" href="https://kldevstudio.com/">
+<link rel="alternate" hreflang="es" href="https://kldevstudio.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://kldevstudio.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kldevstudio.com/">
 <meta property="og:site_name" content="KLdev">
-<meta property="og:title" content="KLdev | Websites and simple apps for anyone">
-<meta property="og:description" content="Fast websites and simple apps for anyone, built by one developer you can text.">
+<meta property="og:title" data-i18n-attr="content:meta.title" content="KLdev | Websites and simple apps for anyone">
+<meta property="og:description" data-i18n-attr="content:og.desc" content="Fast websites and simple apps for anyone, built by one developer you can text.">
 <meta property="og:image" content="https://kldevstudio.com/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="KLdev: websites and simple apps for anyone">
+<meta property="og:image:alt" data-i18n-attr="content:og.alt" content="KLdev: websites and simple apps for anyone">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="es_US">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
-<link rel="icon" href="favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="manifest" href="site.webmanifest">
-<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/js/lang.js"></script>
+<link rel="stylesheet" href="/css/styles.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,18 +52,18 @@
 
 <header class="site-header">
   <div class="bar wrap">
-    <a class="brand" href="#top" aria-label="KLdev, home">
+    <a class="brand" href="#top" aria-label="KLdev, home" data-i18n-attr="aria-label:a.home">
       <svg class="mark" viewBox="0 0 64 64" width="38" height="38" aria-hidden="true" focusable="false"><rect x="3" y="3" width="58" height="58" rx="12" fill="none" stroke="#b7e85b" stroke-width="5"/><path d="M16 20v24M30 20 17.5 32 30 44M37 20v24h11" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="square"/></svg>
       <span class="brand-word">KL<span>dev</span></span>
     </a>
-    <nav class="nav" id="nav" aria-label="Main">
+    <nav class="nav" id="nav" aria-label="Main" data-i18n-attr="aria-label:a.main">
       <a href="#work" data-i18n="nav.work">Work</a>
       <a href="#services" data-i18n="nav.services">Services</a>
       <a href="#process" data-i18n="nav.process">Process</a>
       <a href="#about" data-i18n="nav.about">About</a>
     </nav>
     <div class="bar-actions">
-      <button class="lang" type="button" id="lang" aria-label="ES, cambiar a español">ES</button>
+      <a class="lang" id="lang" href="/es/" hreflang="es" lang="es" aria-label="ES, cambiar a español">ES</a>
       <a class="btn btn-small" href="#contact" data-i18n="nav.cta">Start a project</a>
       <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-i18n-attr="aria-label:nav.menu">
         <span></span><span></span>
@@ -89,10 +93,10 @@
         <div class="slab" aria-hidden="true"></div>
         <div class="browser">
           <div class="browser-bar" aria-hidden="true"><span>leehomeservices.com</span></div>
-          <img src="assets/img/lee-desktop.webp" width="1760" height="1100" alt="Home page of leehomeservices.com: a kitchen photo behind the headline Quality Work You Can Count On and a Get a Quote button." fetchpriority="high" data-i18n-attr="alt:hero.alt">
+          <img src="/assets/img/lee-desktop.webp" width="1760" height="1100" alt="Home page of leehomeservices.com: a kitchen photo behind the headline Quality Work You Can Count On and a Get a Quote button." fetchpriority="high" data-i18n-attr="alt:hero.alt">
         </div>
         <div class="phone">
-          <img src="assets/img/lee-mobile.webp" width="540" height="1168" alt="The same site on a phone." loading="eager" data-i18n-attr="alt:hero.alt2">
+          <img src="/assets/img/lee-mobile.webp" width="540" height="1168" alt="The same site on a phone." loading="eager" data-i18n-attr="alt:hero.alt2">
         </div>
         <figcaption data-i18n="hero.caption">Live site built for Lee Home Services</figcaption>
       </figure>
@@ -108,7 +112,7 @@
 
       <ul class="tiles">
         <li class="tile tile-lee">
-          <div class="tile-media"><img src="assets/img/lee-desktop.webp" width="1760" height="1100" alt="Lee Home Services home page on a laptop." loading="lazy" data-i18n-attr="alt:work.lee.alt"></div>
+          <div class="tile-media"><img src="/assets/img/lee-desktop.webp" width="1760" height="1100" alt="Lee Home Services home page on a laptop." loading="lazy" data-i18n-attr="alt:work.lee.alt"></div>
           <div class="tile-body">
             <p class="tile-kind" data-i18n="work.lee.kind">Website and photo admin</p>
             <h3><a href="projects/lee-home-services.html">Lee Home Services</a></h3>
@@ -246,7 +250,7 @@
           <textarea id="f-msg" name="message" rows="5"></textarea>
           <p class="err" id="e-msg" hidden data-i18n="ct.e.msg">Describe the project in a sentence, or pick a service above.</p>
         </div>
-        <div class="trap" aria-hidden="true"><label>Leave empty <input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
+        <div class="trap" aria-hidden="true"><label><span data-i18n="a.trap">Leave empty</span> <input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
         <button class="btn btn-wide" type="submit" id="send" data-i18n="ct.send">Send message</button>
         <p class="form-status" id="status" role="status" aria-live="polite"></p>
       </form>
@@ -262,7 +266,7 @@
   </div>
 </footer>
 
-<script src="js/config.js"></script>
-<script src="js/main.js" defer></script>
+<script src="/js/config.js"></script>
+<script src="/js/main.js" defer></script>
 </body>
 </html>

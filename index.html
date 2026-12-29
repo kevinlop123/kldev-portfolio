@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-i18n="meta.title">KLdev | Websites and simple apps for anyone</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i18n="meta.title">Web developer in Florida, websites from $500 | KLdev</title>
 <meta name="description" data-i18n-attr="content:meta.desc" content="KLdev is Kevin López, a web developer in Florida who builds fast websites and simple apps for businesses, creators and anyone with an idea. English and Spanish.">
 <meta name="theme-color" content="#171a18">
 <link rel="canonical" href="https://kldevstudio.com/">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kldevstudio.com/">
 <meta property="og:site_name" content="KLdev">
-<meta property="og:title" data-i18n-attr="content:meta.title" content="KLdev | Websites and simple apps for anyone">
+<meta property="og:title" data-i18n-attr="content:meta.title" content="Web developer in Florida, websites from $500 | KLdev">
 <meta property="og:description" data-i18n-attr="content:og.desc" content="Fast websites and simple apps for anyone, built by one developer you can text.">
 <meta property="og:image" content="https://kldevstudio.com/assets/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -41,6 +41,7 @@
   "description": "Web design, websites and simple apps for businesses, creators and individuals.",
   "founder": { "@type": "Person", "name": "Kevin López" },
   "telephone": "+1-786-648-9786",
+  "sameAs": ["https://www.instagram.com/kldevstudio/"],
   "areaServed": "US",
   "address": { "@type": "PostalAddress", "addressRegion": "FL", "addressCountry": "US" },
   "knowsLanguage": ["en", "es"]
@@ -81,7 +82,8 @@
         <span class="line"><span data-i18n="hero.l3">or your idea.</span></span>
       </h1>
       <div class="hero-copy">
-        <p class="lead" data-i18n="hero.lead">I'm Kevin López, a web developer in Florida. I design and build fast, clear websites and simple apps for businesses, creators and anyone with an idea, in English and Spanish.</p>
+        <p class="lead" data-i18n="hero.lead">I'm Kevin López, a web developer in Florida. I build fast, clear websites and simple apps for businesses, creators and anyone with an idea, in English and Spanish.</p>
+        <p class="promise" data-i18n="hero.promise">Websites from $500. You talk to me directly. Everything stays in your name.</p>
         <div class="cta-row">
           <a class="btn" href="#contact" data-i18n="hero.cta1">Start a project</a>
           <a class="link-quiet" href="#work" data-i18n="hero.cta2">See the work</a>
@@ -115,7 +117,7 @@
           <div class="tile-media"><img src="/assets/img/lee-desktop.webp" width="1760" height="1100" alt="Lee Home Services home page on a laptop." loading="lazy" data-i18n-attr="alt:work.lee.alt"></div>
           <div class="tile-body">
             <p class="tile-kind" data-i18n="work.lee.kind">Website and photo admin</p>
-            <h3><a href="projects/lee-home-services.html">Lee Home Services</a></h3>
+            <h3><a href="projects/lee-home-services">Lee Home Services</a></h3>
             <p class="tile-desc" data-i18n="tile.lee.desc">A fast website and private photo admin for a home-repair business in the Bay Area.</p>
             <p class="tile-stack">HTML, CSS, JavaScript, Cloudflare Workers, D1, R2</p>
             <span class="tile-link" aria-hidden="true" data-i18n="tile.view">View project</span>
@@ -144,7 +146,7 @@
           </div>
           <div class="tile-body">
             <p class="tile-kind"><span data-i18n="work.app.kind">Custom web app</span> <span class="soon" data-i18n="soon">Coming soon</span></p>
-            <h3><a href="projects/field-service-app.html" data-i18n="work.app.title">Field-service app</a></h3>
+            <h3><a href="projects/field-service-app" data-i18n="work.app.title">Field-service app</a></h3>
             <p class="tile-desc" data-i18n="tile.app.desc">A web app that takes a job from quote to paid, with crew hours built in.</p>
             <p class="tile-stack">Cloudflare Workers, D1, Stripe</p>
             <span class="tile-link" aria-hidden="true" data-i18n="tile.soon">See what's coming</span>
@@ -227,6 +229,7 @@
           <a class="direct-link" id="email" href="mailto:kevin@kldevstudio.com"><span data-i18n="ct.email">Email</span> <b>kevin@kldevstudio.com</b></a>
           <a class="direct-link" id="call" href="tel:+17866489786"><span data-i18n="ct.call">Call</span> <b>(786) 648-9786</b></a>
           <a class="direct-link" id="text" href="sms:+17866489786"><span data-i18n="ct.text">Text</span> <b>(786) 648-9786</b></a>
+          <a class="direct-link" href="https://www.instagram.com/kldevstudio/" target="_blank" rel="noopener"><span>Instagram</span> <b>@kldevstudio</b></a>
         </div>
       </div>
 
@@ -242,7 +245,7 @@
         </div>
         <div class="field">
           <label for="f-contact" data-i18n="ct.contact">Email or phone</label>
-          <input id="f-contact" name="contact" type="text" autocomplete="email" inputmode="email" required>
+          <input id="f-contact" name="contact" type="text" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" required>
           <p class="err" id="e-contact" hidden data-i18n="ct.e.contact">Add an email or a phone number so I can reply, like name@example.com or (555) 123-4567.</p>
         </div>
         <div class="field">
@@ -262,9 +265,15 @@
   <div class="wrap foot">
     <p>© <span id="year">2026</span> KLdev. <span data-i18n="foot.tag">Web design and app development.</span></p>
     <p data-i18n="foot.loc">Florida, USA</p>
+    <a href="https://www.instagram.com/kldevstudio/" target="_blank" rel="noopener">Instagram</a>
     <a href="#top" data-i18n="foot.top">Back to top</a>
   </div>
 </footer>
+
+<section class="quick" id="quick" aria-label="Quick contact" data-i18n-attr="aria-label:quick.label">
+  <a class="btn btn-line" href="sms:+17866489786" data-i18n="quick.text">Text me</a>
+  <a class="btn" href="#contact" data-i18n="hero.cta1">Start a project</a>
+</section>
 
 <script src="/js/config.js"></script>
 <script src="/js/main.js" defer></script>

@@ -75,7 +75,21 @@
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && nav.classList.contains("is-open")) { setMenu(false); menuBtn.focus(); }
   });
-  window.matchMedia("(min-width: 821px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
+  document.addEventListener("pointerdown", (e) => {
+    if (nav.classList.contains("is-open") && !e.target.closest(".site-header")) setMenu(false);
+  });
+  window.matchMedia("(min-width: 51.3125em)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
+
+  /* ---------- Phone action bar: hidden while the page shows its own contact buttons ---------- */
+  const quick = $("#quick");
+  if (quick) {
+    const onScreen = new Set();
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) onScreen.add(e.target); else onScreen.delete(e.target); });
+      quick.classList.toggle("is-on", onScreen.size === 0);
+    });
+    $$(".hero .cta-row, .tile-cta, .contact, .next, .site-footer").forEach((el) => observer.observe(el));
+  }
 
   /* ---------- Language link: remember the choice and carry the form over ---------- */
   const form = $("#contact-form");

@@ -1,6 +1,6 @@
-# KLdev
+# KLdevStudio
 
-Portfolio and services site for KLdev (Kevin López). Plain HTML, CSS and JavaScript: no dependencies, and nothing to build when deploying.
+Portfolio and services site for KLdevStudio (Kevin López). Plain HTML, CSS and JavaScript: no dependencies, and nothing to build when deploying.
 
 ## Structure
 

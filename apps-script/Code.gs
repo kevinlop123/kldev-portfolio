@@ -1,5 +1,5 @@
 /**
- * KLdev contact form receiver (Google Apps Script web app).
+ * KLdevStudio contact form receiver (Google Apps Script web app).
  *
  * Receives the JSON the site sends, emails it to the account that owns this
  * script, and sends a short confirmation to the visitor when they left an email.
@@ -31,18 +31,18 @@ function doPost(e) {
       data.message || "(no message)"
     ];
 
-    const options = { name: "KLdev website" };
+    const options = { name: "KLdevStudio website" };
     if (isEmail) options.replyTo = data.contact;
     MailApp.sendEmail(owner, "New project message from " + data.name, lines.join("\n"), options);
 
     if (isEmail) {
       const subject = es ? "Recibí tu mensaje" : "I got your message";
       const body = es
-        ? "Hola " + data.name + ",\n\nRecibí tu mensaje y te respondo pronto con los siguientes pasos.\n\nKevin López\nKLdev"
-        : "Hi " + data.name + ",\n\nI got your message and will reply soon with next steps.\n\nKevin López\nKLdev";
+        ? "Hola " + data.name + ",\n\nRecibí tu mensaje y te respondo pronto con los siguientes pasos.\n\nKevin López\nKLdevStudio"
+        : "Hi " + data.name + ",\n\nI got your message and will reply soon with next steps.\n\nKevin López\nKLdevStudio";
       // The message already reached the owner, so a failed confirmation is not an error for the visitor.
       try {
-        MailApp.sendEmail(data.contact, subject, body, { name: "Kevin López | KLdev", replyTo: owner });
+        MailApp.sendEmail(data.contact, subject, body, { name: "Kevin López | KLdevStudio", replyTo: owner });
       } catch (err) {
         console.error("Confirmation not sent", err);
       }

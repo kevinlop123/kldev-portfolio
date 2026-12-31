@@ -227,7 +227,7 @@
       const body = composeText(data);
       if (cfg.email) {
         setStatus(`${MSG[lang].mail} ${cfg.email}.`, "ok");
-        window.location.href = `mailto:${cfg.email}?subject=${encodeURIComponent("KLdev")}&body=${encodeURIComponent(body)}`;
+        window.location.href = `mailto:${cfg.email}?subject=${encodeURIComponent("KLdevStudio")}&body=${encodeURIComponent(body)}`;
       } else {
         setStatus(`${MSG[lang].sms} ${phoneShown}.`, "ok");
         window.location.href = `sms:${phone}?&body=${encodeURIComponent(body)}`;
